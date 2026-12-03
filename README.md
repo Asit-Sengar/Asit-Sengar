@@ -22,7 +22,7 @@
 
 ```typescript
 const asit = {
-  github: "@YOUR_USERNAME",
+  github: "@Asit-Sengar",
   role: "CSE student (2024-2028) at AKTU",
   experience: "ML Intern / Data Analyst @ TechieGenz Softwares (remote, May-Aug 2026)",
   currently: "Building ML projects and leveling up for ML Engineer / Data Analyst roles",
@@ -38,11 +38,11 @@ const asit = {
 };
 ```
 
-I'm a second-year Computer Science student who learns by building. I use Java and DSA as my problem-solving foundation, and I'm putting that into machine learning and data analysis through hands-on projects.
+I'm a third-year Computer Science student who learns by building. I use Java and DSA as my problem-solving foundation, and I'm putting that into machine learning and data analysis through hands-on projects.
 
 I recently finished a 3-month remote internship as a Machine Learning Intern / Data Analyst, and I'm working toward ML internships and placements.
 
-I solve problems on LeetCode in Java (220+ solved so far) and commit to my learning repo regularly.
+I solve problems on LeetCode in Java (245+ solved so far) and commit to my learning repo regularly.
 
 > build things, break them, fix them, repeat.
 
