@@ -1,6 +1,6 @@
 # Hi, I'm Asit Sengar 👋
 
-**Second-year B.Tech Computer Science student building end-to-end machine learning pipelines, data workflows, and algorithmic solutions.**
+**Third-year B.Tech Computer Science student building end-to-end machine learning pipelines, data workflows, and algorithmic solutions.**
 
 ---
 
