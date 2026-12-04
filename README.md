@@ -46,21 +46,20 @@ I am a second-year B.Tech Computer Science student at AKTU (2024–2028 batch), 
 
 ### 🚀 Featured Projects
 
-| Project | Description & Measured Results | Tech Used | Links |
+| Project | Description | Tech Used | Links |
 | :--- | :--- | :--- | :--- |
-| **House Price Prediction** | Regression model featuring a complete preprocessing pipeline (`ColumnTransformer`) deployed as an interactive web app. `[MEASURED_METRIC_1]` | Python, scikit-learn, Pandas, Flask / Streamlit, Render | [Repo](https://github.com/[YOUR_USERNAME]/[HOUSE_PRICE_REPO]) · [Live Demo]([HOUSE_PRICE_DEMO_URL]) |
-| **Heart Disease Prediction** | Logistic regression classification model wrapped in a clean Streamlit interface for real-time predictions. `[MEASURED_METRIC_2]` | Python, scikit-learn, Pandas, Streamlit | [Repo](https://github.com/[YOUR_USERNAME]/[HEART_DISEASE_REPO]) · [Live Demo]([HEART_DISEASE_DEMO_URL]) |
-| **Linear Regression from Scratch** | Pure NumPy implementation covering forward prediction, MSE cost computation, analytical gradient derivation, and a reusable model class. `[MEASURED_METRIC_3]` | Python, NumPy, Matplotlib | [Repo](https://github.com/[YOUR_USERNAME]/[LINREG_SCRATCH_REPO]) |
-| **ml-foundations** | Structured, week-by-week ML engineering repository documenting Python & NumPy fundamentals, EDA workflows, core ML theory, and my first end-to-end project. | Python, NumPy, Pandas, Matplotlib, scikit-learn | [Repo](https://github.com/[YOUR_USERNAME]/ml-foundations) |
-| **DSA in Java** | Collection of 220+ LeetCode solutions implemented in Java, organized across recursion, backtracking, stacks, arrays, and dynamic programming. | Java | [Repo](https://github.com/[YOUR_USERNAME]/[DSA_JAVA_REPO]) |
+| **House Price Prediction** | Regression model featuring a complete preprocessing pipeline (`ColumnTransformer`) deployed as an interactive web app. | Python, scikit-learn, Pandas, Flask / Streamlit, Render | [Repo](https://github.com/Asit-Sengar/Machine_Learning_Projects/tree/main/House_Price_Prediction) · [Live Demo](https://house-price-prediction-asit.onrender.com) |
+| **Heart Disease Prediction** | Logistic regression classification model wrapped in a clean Streamlit interface for real-time predictions. | Python, scikit-learn, Pandas, Streamlit | [Repo](https://github.com/Asit-Sengar/Machine_Learning_Projects/tree/main/Heart_disease_prediction) · [Live Demo](https://heart-disease-prediction-lv4g.onrender.com/) |
+| **ml-foundations** | Structured, week-by-week ML engineering repository documenting Python & NumPy fundamentals, EDA workflows, core ML theory, and my first end-to-end project. | Python, NumPy, Pandas, Matplotlib, scikit-learn | [Repo](https://github.com/Asit-Sengar/ml-foundations) |
+| **DSA in Java** | Collection of 220+ LeetCode solutions implemented in Java, organized across recursion, backtracking, stacks, arrays, and dynamic programming. | Java | [Repo](https://github.com/Asit-Sengar/DSA_with_Java) |
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&theme=transparent&hide_border=true" alt="Asit Sengar's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Asit-Sengar&show_icons=true&theme=transparent&hide_border=true" alt="Asit Sengar's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asit-Sengar&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
 </p>
 
 ---
@@ -76,6 +75,5 @@ I am a second-year B.Tech Computer Science student at AKTU (2024–2028 batch), 
 
 ### 📫 Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([YOUR_LINKEDIN])
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)]([YOUR_LEETCODE])
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[YOUR_EMAIL])
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asit-sengar-743595272)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Asit_Sengar/)
