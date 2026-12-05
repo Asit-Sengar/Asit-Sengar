@@ -6,7 +6,7 @@
 
 ### 🧑‍💻 About Me
 
-I am a second-year B.Tech Computer Science student at AKTU (2024–2028 batch), focused on **Machine Learning Engineering** and **Data Analysis**. I enjoy taking models from raw exploratory data analysis and custom feature pipelines to interactive web deployments.
+I am a Third-year B.Tech Computer Science student at AKTU (2024–2028 batch), focused on **Machine Learning Engineering** and **Data Analysis**. I enjoy taking models from raw exploratory data analysis and custom feature pipelines to interactive web deployments.
 
 - 💼 **Experience:** Worked as a remote **Machine Learning Intern / Data Analyst at TechieGenz Softwares** (May – August 2026), building data workflows and predictive models.
 - 🧩 **Problem Solving:** Solved **220+ LeetCode problems** primarily in **Java**, focusing on recursion, backtracking, stacks, and core data structures.
