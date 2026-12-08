@@ -1,6 +1,6 @@
 # Hi there 👋 I'm Asit Sengar
 
-### Machine Learning Engineer | Deep Learning Enthusiast
+### Machine Learning Engineer | Deep Learning Engineer
 
 ## 👨‍💻 About Me
 
